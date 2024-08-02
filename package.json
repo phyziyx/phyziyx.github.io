@@ -2,7 +2,7 @@
   "name": "next-app-template",
   "version": "0.0.1",
   "private": true,
-  "homepage": "phyziyx.github.io",
+  "homepage": "phyziyx.codes",
   "scripts": {
     "deploy": "gh-pages -d build",
     "predeploy": "npm run build",
