@@ -1,4 +1,7 @@
-import { Fira_Code as FontMono, Inter as FontSans } from "next/font/google";
+import {
+  Red_Hat_Display as FontMono,
+  Red_Hat_Display as FontSans,
+} from "next/font/google";
 
 export const fontSans = FontSans({
   subsets: ["latin"],
