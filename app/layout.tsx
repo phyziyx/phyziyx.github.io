@@ -17,6 +17,18 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  twitter: {
+    card: "summary_large_image",
+    site: "https://phyziyx.codes",
+    creator: "@phyziyx",
+    images: "/favicon.ico",
+  },
+  openGraph: {
+    url: "https://phyziyx.codes",
+    type: "website",
+    title: "Phyziyx",
+    description: "Phyziyx - Personal blog and portfolio",
+  },
 };
 
 export const viewport: Viewport = {
