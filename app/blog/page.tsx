@@ -23,7 +23,9 @@ export default function Page() {
         ))}
       </ul>
       {blogsPosts.length === 0 && (
-        <p>No blog posts found. Come back later...</p>
+        <p className="text-lg">
+          No blog posts found. Check back again later...
+        </p>
       )}
     </div>
   );
