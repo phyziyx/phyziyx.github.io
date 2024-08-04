@@ -60,7 +60,7 @@ export default function Home() {
             <CardHeader className="flex flex-col text-center">
               <SolarBoltCircleBold
                 className="text-green-500 animate-pulse"
-                size={36}
+                size={32}
               />
             </CardHeader>
             <CardBody className="flex flex-col content-center items-center text-center justify-center px-4">
@@ -75,7 +75,7 @@ export default function Home() {
               <SolarCityBold className="mx-4" /> Location
             </CardHeader>
             <CardBody className="flex flex-col content-center items-center text-center justify-center px-4">
-              <div className="flex flex-wrap gap-1.5 text-base">
+              <div className="flex flex-wrap gap-1.5 text-2xl">
                 Karachi, Pakistan
               </div>
             </CardBody>
