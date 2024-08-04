@@ -5,6 +5,9 @@ import {
   NavbarContent,
   NavbarBrand,
   NavbarItem,
+  NavbarMenuToggle,
+  NavbarMenu,
+  NavbarMenuItem,
 } from "@nextui-org/navbar";
 import { Button } from "@nextui-org/button";
 import { Link } from "@nextui-org/link";
@@ -22,6 +25,7 @@ import {
   HeartFilledIcon,
   LinkedInLogo,
 } from "@/components/icons";
+import { Divider } from "@nextui-org/divider";
 
 export const Navbar = () => {
   const pathName = usePathname();
@@ -115,22 +119,48 @@ export const Navbar = () => {
           <LinkedInLogo className="text-default-500" />
         </Link>
         <ThemeSwitch />
-        {/* <NavbarMenuToggle /> */}
+        <NavbarMenuToggle />
       </NavbarContent>
 
-      {/* <NavbarMenu>
+      {/* ? "primary"
+: index === siteConfig.navMenuItems.length - 1
+  ? "danger"
+  : "foreground" */}
+
+      <NavbarMenu>
         <div className="mx-4 mt-2 flex flex-col gap-2">
-          {siteConfig.links.map((item, index) => (
-            <NavbarMenuItem key={`${item}-${index}`}>
+          <NavbarMenuItem>
+            <Link color="foreground" href={siteConfig.links.linkedin} size="lg">
+              <LinkedInLogo className="text-default-500 mr-2" />
+              LinkedIn
+            </Link>
+          </NavbarMenuItem>
+          <NavbarMenuItem>
+            <Link color="foreground" href={siteConfig.links.github} size="lg">
+              <GithubIcon className="text-default-500 mr-2" />
+              Github
+            </Link>
+          </NavbarMenuItem>
+          <NavbarMenuItem>
+            <Link color="foreground" href={siteConfig.links.discord} size="lg">
+              <DiscordIcon className="text-default-500 mr-2" />
+              Discord
+            </Link>
+          </NavbarMenuItem>
+          <NavbarMenuItem>
+            <Link color="foreground" href={siteConfig.links.twitter} size="lg">
+              <TwitterIcon className="text-default-500 mr-2" />
+              Twitter
+            </Link>
+          </NavbarMenuItem>
+          <NavbarItem>
+            <Divider />
+          </NavbarItem>
+          {siteConfig.navItems.map((item) => (
+            <NavbarMenuItem key={item.href}>
               <Link
-                color={
-                  index === 2
-                    ? "primary"
-                    : index === siteConfig.navMenuItems.length - 1
-                      ? "danger"
-                      : "foreground"
-                }
-                href="#"
+                color={item.href === pathName ? "primary" : "foreground"}
+                href={item.href}
                 size="lg"
               >
                 {item.label}
@@ -138,7 +168,7 @@ export const Navbar = () => {
             </NavbarMenuItem>
           ))}
         </div>
-      </NavbarMenu> */}
+      </NavbarMenu>
     </NextUINavbar>
   );
 };

@@ -20,7 +20,7 @@ export const siteConfig = {
   links: {
     github: "https://github.com/phyziyx",
     twitter: "https://twitter.com/phyziyx",
-    discord: "https://discord.gg/9b6yyZKmH4",
+    discord: "https://discord.com/users/654952737720631307",
     linkedin: "https://www.linkedin.com/in/ali-khowaja-phy/",
     sponsor: "",
   },
