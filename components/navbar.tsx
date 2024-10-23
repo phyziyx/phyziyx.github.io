@@ -15,17 +15,16 @@ import { link as linkStyles } from "@nextui-org/theme";
 import NextLink from "next/link";
 import clsx from "clsx";
 import { usePathname } from "next/navigation";
+import { Divider } from "@nextui-org/divider";
 
 import { siteConfig } from "@/config/site";
 import { ThemeSwitch } from "@/components/theme-switch";
 import {
-  TwitterIcon,
   GithubIcon,
   DiscordIcon,
   HeartFilledIcon,
   LinkedInLogo,
 } from "@/components/icons";
-import { Divider } from "@nextui-org/divider";
 
 export const Navbar = () => {
   const pathName = usePathname();
@@ -82,19 +81,21 @@ export const Navbar = () => {
           <Button
             isIconOnly
             aria-label="Discord"
+            as={Link}
             href={siteConfig.links.discord}
             variant="light"
           >
             <DiscordIcon className="text-default-500" />
           </Button>
-          <Button
+          {/* <Button
             isIconOnly
             aria-label="Twitter"
+            as={Link}
             href={siteConfig.links.twitter}
             variant="light"
           >
             <TwitterIcon className="text-default-500" />
-          </Button>
+          </Button> */}
           <ThemeSwitch />
         </NavbarItem>
         <NavbarItem className="hidden md:flex">
@@ -147,12 +148,12 @@ export const Navbar = () => {
               Discord
             </Link>
           </NavbarMenuItem>
-          <NavbarMenuItem>
+          {/* <NavbarMenuItem>
             <Link color="foreground" href={siteConfig.links.twitter} size="lg">
               <TwitterIcon className="text-default-500 mr-2" />
               Twitter
             </Link>
-          </NavbarMenuItem>
+          </NavbarMenuItem> */}
           <NavbarItem>
             <Divider />
           </NavbarItem>
