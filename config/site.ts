@@ -16,6 +16,14 @@ export const siteConfig = {
       label: "About",
       href: "/about",
     },
+    // {
+    //   label: "Techstack",
+    //   href: "/tech",
+    // },
+    {
+      label: "Projects",
+      href: "/projects",
+    },
   ],
   links: {
     github: "https://github.com/phyziyx",
