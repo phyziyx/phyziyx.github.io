@@ -18,13 +18,13 @@ const projects: Project[] = [
     url: "https://github.com/phyziyx/teacher-grading",
     description:
       "A small fun project made using MERN stack which lets students evaluate their teachers based on a set of questions",
-    tech: "React.js 18, Express, MongoDB, Node.js 20",
+    tech: "React.js 18, Express, Mongoose, MongoDB, Node.js 20",
   },
   {
     url: "https://github.com/phyziyx/course-control",
     name: "Course Control",
     description: "A course management system for teachers and students.",
-    tech: "React.js 18, Express, MongoDB, Node.js 20",
+    tech: "React.js 18, Express, Mongoose, MongoDB, Node.js 20",
   },
   {
     url: "https://github.com/phyziyx/steam2pcgw",
@@ -64,9 +64,15 @@ const projects: Project[] = [
     name: "KwikCards",
     url: "https://github.com/phyziyx/",
     description: "An AI powered flashcards app that helps you learn faster.",
-    tech: "React 18, Express, Postgres, pgVector, Node.js",
+    tech: "React.js 18, Express, Postgres, pgVector, Node.js",
     private: true,
   },
+  {
+    name: "Quiz Game",
+    url: "https://github.com/phyziyx/quiz-gui-java",
+    description: "CLI turned GUI Quiz game with timers for my Uni project",
+    tech: "Java, JDBC, MySQL, Java Swing"
+  }
 ];
 
 export default function ProjectsPage() {
