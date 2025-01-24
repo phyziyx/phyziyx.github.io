@@ -13,8 +13,16 @@ interface Project {
 }
 
 const projects: Project[] = [
+    {
+    name: "Luminae",
+    url: "https://luminae-one.vercel.app",
+    description:
+      "A SaaS made for agency owners to manage their clients and projects.",
+    tech: "Next.js 15, Clerk, Prisma, Node.js 22",
+    private: true,
+  },
   {
-    name: "Teacher Grading",
+    name: "Teacher Evaluation",
     url: "https://github.com/phyziyx/teacher-grading",
     description:
       "A small fun project made using MERN stack which lets students evaluate their teachers based on a set of questions",
@@ -32,14 +40,6 @@ const projects: Project[] = [
     description:
       "A small utility that scrapes Steam links to create PCGamingWiki articles.",
     tech: "Go",
-  },
-  {
-    name: "Luminae",
-    url: "https://github.com/phyziyx/luminae",
-    description:
-      "A SaaS made for agency owners to manage their clients and projects.",
-    tech: "Next.js 15, Clerk, Prisma, Node.js 22",
-    private: true,
   },
   {
     url: "https://github.com/phyziyx/stylice",
@@ -72,6 +72,12 @@ const projects: Project[] = [
     url: "https://github.com/phyziyx/quiz-gui-java",
     description: "CLI turned GUI Quiz game with timers for my Uni project",
     tech: "Java, JDBC, MySQL, Java Swing"
+  },
+  {
+    name: "Liberty City Roleplay",
+    url: "https://lc-rp.gg",
+    description: "A roleplay game server for unofficial multiplayer experience for Grand Theft Auto V",
+    tech: "MongoDB, Node.js, React.js, TypeScript, Redux Toolkit, Tanstack Query, Strapi"
   }
 ];
 
