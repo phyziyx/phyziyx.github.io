@@ -111,6 +111,18 @@ a:hover {
   border-radius: 3px;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 .skip-link {
   position: fixed;
   top: -100%;
@@ -371,6 +383,55 @@ pre::-webkit-scrollbar-thumb {
 .highlighter-rouge .highlight,
 .highlight pre {
   margin: 0;
+}
+
+/* Copy button (added by assets/js/code-copy.js) */
+.has-copy-button {
+  position: relative;
+}
+
+.has-copy-button pre {
+  padding-right: 3.25rem;
+}
+
+.copy-button {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgb(39, 40, 34, 0.9);
+  color: var(--monokai-comment);
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.copy-button:hover,
+.copy-button.is-copied {
+  border-color: var(--monokai-green);
+  color: var(--monokai-green);
+}
+
+@media (hover: hover) {
+  .copy-button {
+    opacity: 0;
+  }
+
+  .has-copy-button:hover .copy-button,
+  .has-copy-button:focus-within .copy-button {
+    opacity: 1;
+  }
 }
 
 /* Rouge / Monokai tokens */
@@ -752,6 +813,71 @@ tbody tr:nth-child(even) {
   font-size: 0.78rem;
 }
 
+/* Good finds -------------------------------------------------------------- */
+
+.finds-section {
+  margin-top: 2.75rem;
+}
+
+.finds-section h2 {
+  margin-bottom: 1rem;
+  color: var(--monokai-green);
+  font-size: 1.35rem;
+}
+
+.finds-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.find-item {
+  padding: 1.05rem 1.15rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--monokai-pink);
+  border-radius: var(--radius);
+  background: var(--monokai-surface);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.find-item:hover {
+  border-left-color: var(--monokai-green);
+  background: var(--monokai-surface-raised);
+  transform: translateY(-2px);
+}
+
+.find-title {
+  display: inline-block;
+  color: var(--monokai-cyan);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.find-title:hover {
+  color: var(--monokai-green);
+  text-decoration: none;
+}
+
+.find-meta {
+  margin: 0.25rem 0 0;
+  color: var(--monokai-comment);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.find-note {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 /* Scrollbars -------------------------------------------------------------- */
 
 ::-webkit-scrollbar {
@@ -812,6 +938,10 @@ tbody tr:nth-child(even) {
   .reference-tooltip {
     max-width: min(280px, 80vw);
   }
+
+  .finds-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 450px) {
@@ -852,7 +982,9 @@ tbody tr:nth-child(even) {
 
   .site-header,
   .site-footer,
-  .skip-link {
+  .copy-button,
+  .skip-link,
+  .visually-hidden {
     display: none;
   }
 
@@ -875,5 +1007,9 @@ tbody tr:nth-child(even) {
     border-color: #ccc;
     background: #f6f6f6;
     color: #1a1a1a;
+  }
+
+  .has-copy-button pre {
+    padding-right: 1.25rem;
   }
 }

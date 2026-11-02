@@ -6,7 +6,7 @@ permalink: /blog/
 
 # Blog
 
-Technical articles, tutorials, and notes.
+Technical articles, tutorials, and thoughts.
 
 {% for post in site.posts %}
 

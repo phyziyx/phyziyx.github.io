@@ -49,9 +49,9 @@ _Aug 2025 – Sep 2026_
 
 ## Skills
 
-- Languages: C#, JavaScript, HTML, CSS
-- Backend: C#
-- Databases: T-SQL
+- **Languages:** C# (.NET Framework/Core/8+), JavaScript, HTML, CSS
+- **Backend:** ASP.NET
+- **Databases:** T-SQL, Entity Framework
 
 ## Education
 

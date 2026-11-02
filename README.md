@@ -54,3 +54,10 @@ The linters are:
 - **html-validate** for the generated `_site/**/*.html`
 
 CI runs the same checks in `.github/workflows/ci.yml`.
+
+## Content
+
+- Posts live in `_posts/` and are listed on `/blog/`.
+- Books are defined in `_data/books.yml` and rendered on `/books/`.
+- Good finds (blogs, videos, threads) are defined in `_data/good_finds.yml`
+  and rendered on `/good-finds/`. Empty sections are skipped automatically.
