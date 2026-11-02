@@ -1,6 +1,7 @@
 title: Phyziyx
 description: Personal website and technical blog
-url: "https://github.github.io"
+domain: "phyziyx.github.io"
+url: "https://phyziyx.github.io"
 baseurl: ""
 
 markdown: kramdown
