@@ -31,11 +31,11 @@
   --muted: var(--monokai-muted);
   --border: var(--monokai-border);
   --accent: var(--monokai-cyan);
-
   --font-sans:
-    "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    "Inter", "Segoe UI", system-ui, -apple-system, "BlinkMacSystemFont",
+    sans-serif;
   --font-mono:
-    ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    ui-monospace, "SFMono-Regular", "SF Mono", "Menlo", "Consolas",
     "Liberation Mono", monospace;
   --content-width: 850px;
   --radius: 8px;
@@ -63,7 +63,7 @@ body {
   background:
     radial-gradient(
       900px 500px at 50% -20%,
-      rgba(166, 226, 46, 0.06),
+      rgb(166, 226, 46, 0.06),
       transparent 70%
     ),
     var(--background);
@@ -72,7 +72,7 @@ body {
   font-size: 1rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
+  text-rendering: optimizelegibility;
 }
 
 ::selection {
@@ -136,8 +136,7 @@ a:hover {
   top: 0;
   z-index: 50;
   border-bottom: 1px solid var(--border);
-  background: rgba(30, 31, 28, 0.9);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgb(30, 31, 28, 0.9);
   backdrop-filter: blur(12px);
 }
 
@@ -535,7 +534,7 @@ th {
 }
 
 tbody tr:nth-child(even) {
-  background: rgba(62, 61, 50, 0.35);
+  background: rgb(62, 61, 50, 0.35);
 }
 
 /* Post -------------------------------------------------------------------- */
@@ -611,7 +610,7 @@ tbody tr:nth-child(even) {
   flex-shrink: 0;
   padding: 1.75rem 0;
   border-top: 1px solid var(--border);
-  background: rgba(30, 31, 28, 0.55);
+  background: rgb(30, 31, 28, 0.55);
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 0.8rem;
@@ -657,27 +656,20 @@ tbody tr:nth-child(even) {
   z-index: 100;
   bottom: calc(100% + 8px);
   left: 50%;
-
   width: max-content;
   max-width: 280px;
-
   padding: 0.85rem 1rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-
   background: var(--monokai-bg-deep);
   color: var(--foreground);
-
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
-
+  box-shadow: 0 12px 30px rgb(0, 0, 0, 0.55);
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
-
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-
   transform: translate(-50%, 5px);
   transition:
     opacity 0.15s ease,
@@ -731,7 +723,7 @@ tbody tr:nth-child(even) {
   border: 1px solid var(--border);
   border-radius: 6px;
   background: var(--monokai-surface);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 8px 20px rgb(0, 0, 0, 0.45);
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease,
@@ -742,7 +734,7 @@ tbody tr:nth-child(even) {
   transform: translateY(-5px);
   border-color: var(--monokai-green);
   box-shadow:
-    0 14px 30px rgba(0, 0, 0, 0.6),
+    0 14px 30px rgb(0, 0, 0, 0.6),
     0 0 0 1px var(--monokai-green);
 }
 
@@ -854,7 +846,7 @@ tbody tr:nth-child(even) {
   }
 
   body {
-    background: #ffffff;
+    background: #fff;
     color: #1a1a1a;
   }
 
@@ -880,7 +872,7 @@ tbody tr:nth-child(even) {
 
   pre,
   blockquote {
-    border-color: #cccccc;
+    border-color: #ccc;
     background: #f6f6f6;
     color: #1a1a1a;
   }

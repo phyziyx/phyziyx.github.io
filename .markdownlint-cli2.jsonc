@@ -1,0 +1,12 @@
+{
+  "config": {
+    "MD013": false,
+    "MD025": false,
+    "MD026": false,
+    "MD033": false,
+    "MD034": false,
+    "MD036": false,
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["_site/**", "node_modules/**", "vendor/**"],
+}

@@ -4,7 +4,7 @@ title: Resume
 permalink: /resume/
 ---
 
-# Your Name
+# Mohammed Ali Khowaja
 
 Software Engineer
 
@@ -17,13 +17,13 @@ Karachi, Pakistan
 
 ---
 
-# Summary
+# Professional Summary
 
-Software Engineer with experience building production-grade fintech and
-distributed systems, with a deep interest in scalable architecture and
-clean code principles. Proven ability to lead collaborative development
-efforts, mentor peers, and deliver throughout the full software
-development life cycle using C#, Go, Node.js, and Python.
+Software Engineer with experience building production-ready systems,
+with a deep interest in scalable architecture and clean code principles.
+Proven ability to lead collaborative development efforts, mentor peers,
+and deliver throughout the full software development life cycle using
+C#, Go, Node.js, and Python.
 
 ## Experience
 
@@ -57,7 +57,7 @@ _Aug 2025 – Sep 2026_
 
 ### Institute of Business Administration (IBA)
 
-MSc Artificial Intelligence [(Scholar)] — Expected 2028
+MSc Artificial Intelligence (Scholar) — Expected 2028
 
 ### SZABIST University
 
