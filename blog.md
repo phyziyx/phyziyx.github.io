@@ -21,7 +21,7 @@ Technical articles, tutorials, and notes.
     {{ post.date | date: "%B %d, %Y" }}
   </p>
 
-  <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+  <p>{{ post.description | strip_html | truncate: 180 }}</p>
 
 <a href="{{ post.url | relative_url }}">Read more →</a>
 
