@@ -1,0 +1,14 @@
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="{{ '/' | relative_url }}">
+      <span class="logo-prompt" aria-hidden="true">~/</span>{{ site.title }}
+    </a>
+
+    <div class="nav-links">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/resume/' | relative_url }}"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Resume</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} aria-current="page"{% endif %}>Books</a>
+    </div>
+  </nav>
+</header>

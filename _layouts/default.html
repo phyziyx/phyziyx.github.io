@@ -3,9 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#272822" />
     <title>
-      {% if page.title %} {{ page.title }} | {{ site.title }} {% else %} {{
-      site.title }} {% endif %}
+      {% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}
     </title>
     <meta
       name="description"
@@ -17,9 +18,11 @@
     />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     {% include header.html %}
 
-    <main class="container">{{ content }}</main>
+    <main id="main" class="container">{{ content }}</main>
 
     {% include footer.html %}
   </body>
