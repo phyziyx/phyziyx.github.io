@@ -1,0 +1,14 @@
+- title: "Designing Data-Intensive Applications"
+  author: "Martin Kleppmann"
+  cover: "https://www.oreilly.com/covers/urn:orm:book:9781098119058/296w/?format=webp"
+  url: "https://dataintensive.net/"
+
+- title: "Designing Machine Learning Systems"
+  author: "Chip Huyen"
+  cover: "https://www.oreilly.com/covers/urn:orm:book:9781098107956/296w/?format=webp"
+  url: "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"
+
+- title: "AI Engineering"
+  author: "Chip Huyen"
+  cover: "https://www.oreilly.com/covers/urn:orm:book:9781098166298/296w/?format=webp"
+  url: "https://www.oreilly.com/library/view/ai-engineering/9781098166298/"

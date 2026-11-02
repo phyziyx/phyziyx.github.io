@@ -1,0 +1,15 @@
+title: Phyziyx
+description: Personal website and technical blog
+url: "https://github.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
