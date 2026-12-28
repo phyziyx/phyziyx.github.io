@@ -21,7 +21,7 @@ A collection of books I've read over the years.
   loading="lazy"
 >
 
-<h3>{{ book.title }}</h3>
+<h2>{{ book.title }}</h2>
 
 {% if book.url %}
 </a>

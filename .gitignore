@@ -63,3 +63,6 @@ _site/
 
 # Node
 node_modules/
+
+# Lighthouse CI
+.lighthouseci/

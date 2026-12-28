@@ -11,15 +11,17 @@
     "lint": "npm run lint:css && npm run lint:markdown && npm run lint:format",
     "lint:css": "stylelint \"assets/css/**/*.css\"",
     "lint:markdown": "markdownlint-cli2",
-    "lint:format": "prettier --check \"assets/css/**/*.css\" \"*.{yml,yaml,json,jsonc}\" \"_data/**/*.{yml,yaml}\" \".github/**/*.yml\"",
+    "lint:format": "prettier --check \"assets/css/**/*.css\" \"*.{yml,yaml,json,jsonc}\" \".lighthouserc.json\" \"_data/**/*.{yml,yaml}\" \".github/**/*.yml\"",
     "lint:html": "html-validate \"_site/**/*.html\"",
-    "lint:fix": "stylelint \"assets/css/**/*.css\" --fix && markdownlint-cli2 --fix && prettier --write \"assets/css/**/*.css\" \"*.{yml,yaml,json,jsonc}\" \"_data/**/*.{yml,yaml}\" \".github/**/*.yml\"",
-    "check": "npm run lint && npm run build && npm run lint:html"
+    "lint:fix": "stylelint \"assets/css/**/*.css\" --fix && markdownlint-cli2 --fix && prettier --write \"assets/css/**/*.css\" \"*.{yml,yaml,json,jsonc}\" \".lighthouserc.json\" \"_data/**/*.{yml,yaml}\" \".github/**/*.yml\"",
+    "check": "npm run lint && npm run build && npm run lint:html",
+    "lighthouse": "lhci autorun"
   },
   "engines": {
     "node": ">=20"
   },
   "devDependencies": {
+    "@lhci/cli": "^0.18.0",
     "html-validate": "^11.18.0",
     "markdownlint-cli2": "^0.24.0",
     "prettier": "^3.9.10",

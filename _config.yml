@@ -11,6 +11,7 @@ plugins:
   - jekyll-feed
 
 exclude:
+  - .lighthouseci
   - Gemfile
   - Gemfile.lock
   - README.md

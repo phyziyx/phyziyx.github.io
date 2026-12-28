@@ -1,0 +1,34 @@
+{%- assign entries = include.entries -%}
+{%- assign kind = include.kind -%}
+{%- if kind == 'category' -%}
+  {%- assign heading_id = 'categories-heading' -%}
+{%- else -%}
+  {%- assign heading_id = 'tags-heading' -%}
+{%- endif -%}
+<section class="taxonomy-section" aria-labelledby="{{ heading_id }}">
+  <h2 id="{{ heading_id }}">{{ include.heading }}</h2>
+
+  <ul class="taxonomy-cloud">
+    {%- for entry in entries %}
+    <li>
+      <a class="taxonomy-chip{% if kind == 'category' %} taxonomy-chip-category{% endif %}" href="#{{ kind }}-{{ entry[0] | slugify }}">{% if kind == 'tag' %}#{% endif %}{{ entry[0] | escape }} <span class="taxonomy-count">{{ entry[1].size }}</span></a>
+    </li>
+    {%- endfor %}
+  </ul>
+
+  <div class="taxonomy-groups">
+    {%- for entry in entries %}
+    <div class="taxonomy-group" id="{{ kind }}-{{ entry[0] | slugify }}">
+      <h3>{% if kind == 'tag' %}#{% endif %}{{ entry[0] | escape }}</h3>
+      <ul class="taxonomy-posts">
+        {%- for post in entry[1] %}
+        <li>
+          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <span class="taxonomy-date">{{ post.date | date: "%b %d, %Y" }}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

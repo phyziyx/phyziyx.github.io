@@ -8,34 +8,35 @@ permalink: /
 
 Welcome to my site.
 
-I'm Ali Khowaja, on the interwebs I go by Phyziyx (or "Phy" for short),
-a software engineer interested in writing scalable and efficient software.
+I'm Ali Khowaja, on the interwebs I go by Phyziyx (or "Phy" for short), a software engineer interested in writing scalable and efficient software.
 
-You can find my thoughts on software engineering, technology, video games
-and building better software and products <a href="/blog">here!</a>
+You can find my thoughts on software engineering, technology, video games and building better software and products <a href="/blog">here!</a>
 
-If you're interested in finding some good <a href="/books">books</a> to read,
-or just some <a href="/good-finds">useful material</a>!
+If you're interested in finding some good <a href="/books">books</a> to read, or just some <a href="/good-finds">useful material</a>!
 
 ## What I do
 
-- System Design
 - Web Backend Development
+- System Design
 - Product Design
 - Game Design and Development
 
+## Work Availability
+
+Open to remote opportunities or in-person opportunities in Karachi, Pakistan, with preference in Full-Stack Product Engineer / Systems Engineer, but open to other roles as well.  I enjoy ownership and being part of team where learning is valued and excellence is the goal.
+
 ## Tools and Technology
 
-Primarily working as a full-stack one-man army
+Primarily working as a full-stack engineer
 
-- **Languages**: Go, C#, JavaScript/TypeScript, Python
-- **Databases**: SQL (MySQL 8.4+, MariaDB 11.x+, Postgres 17+, SQLite 3.x, Turso), NoSQL (MongoDB, Redis), Vector databases (Qdrant, pgvector)
+- **Languages**: Go, C#, JavaScript/TypeScript (ECMAScript), Python 3
+- **Databases**: SQL (MySQL 8.4+, MariaDB 11+, Postgres 17+, SQLite 3.x, Turso), NoSQL (MongoDB, Redis), Vector databases (Qdrant, pgvector)
 - **AI**: PyTorch, LangChain, OpenAI, Scikit-Learn
-- **Search**: ElasticSearch, MeiliSearch
-- **Frontend**: Tanstack, React.js, Next.js, Vue.js
+- **Search**: ElasticSearch, Meilisearch
+- **Frontend**: Tanstack suite, React.js 18+, Next.js 14+, React Router 6+, Vue.js 3
 - **CI/CD**: GitHub Actions, GitLab CI/CD
-- **Infrastructure/Ops**: Docker, PM2
-- **Misc**: OpenTelemetry
+- **Infrastructure/Ops**: Docker/Compose, PM2
+- **Misc**: OpenTelemetry, PostHog
 
 <!-- ## Featured Projects
 

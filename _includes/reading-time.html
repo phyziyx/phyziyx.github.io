@@ -1,0 +1,4 @@
+{%- assign reading_words = include.content | strip_html | number_of_words -%}
+{%- assign reading_minutes = reading_words | divided_by: 200.0 | ceil -%}
+{%- if reading_minutes < 1 -%}{%- assign reading_minutes = 1 -%}{%- endif -%}
+{{- reading_minutes }} min read

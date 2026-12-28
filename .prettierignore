@@ -1,4 +1,5 @@
 _site/
+.lighthouseci/
 node_modules/
 vendor/
 Gemfile.lock

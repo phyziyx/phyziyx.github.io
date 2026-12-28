@@ -1,0 +1,11 @@
+{%- assign taxonomy_post = include.post -%}
+{%- if taxonomy_post.categories.size > 0 or taxonomy_post.tags.size > 0 -%}
+<div class="taxonomy">
+  {%- for category in taxonomy_post.categories %}
+  <a class="taxonomy-chip taxonomy-chip-category" href="{{ '/tags/' | relative_url }}#category-{{ category | slugify }}">{{ category | escape }}</a>
+  {%- endfor %}
+  {%- for tag in taxonomy_post.tags %}
+  <a class="taxonomy-chip" href="{{ '/tags/' | relative_url }}#tag-{{ tag | slugify }}">#{{ tag | escape }}</a>
+  {%- endfor %}
+</div>
+{%- endif -%}
